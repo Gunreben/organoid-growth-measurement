@@ -1,0 +1,13 @@
+# Model checkpoint (too large for GitHub)
+*.pt
+
+# Raw microscopy images
+images/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Cursor IDE
+.cursor/
